@@ -1,0 +1,17 @@
+C:\Users\Lenovo\Desktop\C#.VS\Demo01Solution\OOP Session02\bin\Debug\net10.0\OOP Session02.exe
+C:\Users\Lenovo\Desktop\C#.VS\Demo01Solution\OOP Session02\bin\Debug\net10.0\OOP Session02.deps.json
+C:\Users\Lenovo\Desktop\C#.VS\Demo01Solution\OOP Session02\bin\Debug\net10.0\OOP Session02.runtimeconfig.json
+C:\Users\Lenovo\Desktop\C#.VS\Demo01Solution\OOP Session02\bin\Debug\net10.0\OOP Session02.runtimeconfig.dev.json
+C:\Users\Lenovo\Desktop\C#.VS\Demo01Solution\OOP Session02\bin\Debug\net10.0\OOP Session02.dll
+C:\Users\Lenovo\Desktop\C#.VS\Demo01Solution\OOP Session02\bin\Debug\net10.0\OOP Session02.pdb
+C:\Users\Lenovo\Desktop\C#.VS\Demo01Solution\OOP Session02\obj\Debug\net10.0\OOP Session02.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\C#.VS\Demo01Solution\OOP Session02\obj\Debug\net10.0\OOP Session02.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\C#.VS\Demo01Solution\OOP Session02\obj\Debug\net10.0\OOP Session02.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\C#.VS\Demo01Solution\OOP Session02\obj\Debug\net10.0\OOP Session02.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\C#.VS\Demo01Solution\OOP Session02\obj\Debug\net10.0\OOP Session02.sourcelink.json
+C:\Users\Lenovo\Desktop\C#.VS\Demo01Solution\OOP Session02\obj\Debug\net10.0\OOP Session02.dll
+C:\Users\Lenovo\Desktop\C#.VS\Demo01Solution\OOP Session02\obj\Debug\net10.0\refint\OOP Session02.dll
+C:\Users\Lenovo\Desktop\C#.VS\Demo01Solution\OOP Session02\obj\Debug\net10.0\OOP Session02.pdb
+C:\Users\Lenovo\Desktop\C#.VS\Demo01Solution\OOP Session02\obj\Debug\net10.0\OOP Session02.genruntimeconfig.cache
+C:\Users\Lenovo\Desktop\C#.VS\Demo01Solution\OOP Session02\obj\Debug\net10.0\ref\OOP Session02.dll
+C:\Users\Lenovo\Desktop\C#.VS\Demo01Solution\OOP Session02\obj\Debug\net10.0\OOP Sess.5DDD631B.Up2Date
